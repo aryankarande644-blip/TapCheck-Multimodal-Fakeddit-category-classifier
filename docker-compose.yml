@@ -1,0 +1,10 @@
+services:
+  tapcheck:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      # Required: place best_model.pt inside ./models on your machine
+      - ./models:/app/models:ro
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true

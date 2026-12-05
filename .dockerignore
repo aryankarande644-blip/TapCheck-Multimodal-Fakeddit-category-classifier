@@ -1,0 +1,22 @@
+.git
+__pycache__/
+*.pyc
+venv/
+.venv/
+tmp/
+*.log
+
+# Large/local-only artifacts (mount or provide separately)
+models/best_model.pt
+dataset/multimodal_only_samples/multimodal_train.tsv
+dataset/multimodal_only_samples/multimodal_validate.tsv
+dataset/multimodal_only_samples/multimodal_test_public.tsv
+test_samples/
+backups/
+results/
+verification/results/
+
+# IDE/OS
+.DS_Store
+.vscode/
+.idea/
