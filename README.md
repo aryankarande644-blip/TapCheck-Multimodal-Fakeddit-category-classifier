@@ -3,10 +3,22 @@
 Streamlit app that classifies a news headline + image into one of 6 Fakeddit dataset categories (RoBERTa + ResNet50 cosine-fusion, 90% confidence review rule).
 
 ## What’s NOT in this repo (too large for GitHub)
-- `models/best_model.pt` (**569 MB**, required for predictions) — obtain it from the project author and place it at `models/best_model.pt`.
+- `models/best_model.pt` (**569 MB**, required for predictions) — **download from the GitHub Release asset** `best_model.pt` and place it at `models/best_model.pt` (see below).
 - `dataset/multimodal_only_samples/multimodal_train.tsv` (149 MB, training only).
 
 The tokenizer (`models/roberta_tokenizer/`) is included.
+
+## Get the model weights (required)
+Download the `best_model.pt` release asset and put it in `models/`:
+```bash
+mkdir -p models
+# Option A: GitHub CLI (recommended)
+gh release download --repo aryankarande644-blip/TapCheck-Multimodal-Fakeddit-category-classifier --pattern "best_model.pt" --dir models
+
+# Option B: direct URL (replace <TAG> with the release tag, e.g. v1.0)
+curl -L -o models/best_model.pt \
+  https://github.com/aryankarande644-blip/TapCheck-Multimodal-Fakeddit-category-classifier/releases/download/<TAG>/best_model.pt
+```
 
 ## Run locally (Python)
 ```bash
