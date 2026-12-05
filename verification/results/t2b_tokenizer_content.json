@@ -1,0 +1,32 @@
+{
+  "note": "T2 (direct load) could not run: reference tokenizer.json saved by a newer tokenizers release than TapCheck/venv (0.19.1) can parse.",
+  "results": [
+    {
+      "test": "T2b-1 vocabulary identical",
+      "status": "PASS",
+      "details": "app 50265 vs reference 50265 entries"
+    },
+    {
+      "test": "T2b-2 merge list identical (same order)",
+      "status": "PASS",
+      "details": "app 50000 vs reference 50000 merges"
+    },
+    {
+      "test": "T2b-3 special/added tokens identical",
+      "status": "PASS",
+      "details": "[(0, '<s>'), (1, '<pad>'), (2, '</s>'), (3, '<unk>'), (50264, '<mask>')]"
+    },
+    {
+      "test": "T2b-4 normalizer / pre-tokenizer / post-processor / decoder identical",
+      "status": "PASS",
+      "details": "all identical"
+    },
+    {
+      "test": "T2b-5 identical input_ids / attention_mask on 4,000 texts",
+      "status": "PASS",
+      "details": "4000/4000 identical"
+    }
+  ],
+  "settings_differing": [],
+  "differing_examples": []
+}

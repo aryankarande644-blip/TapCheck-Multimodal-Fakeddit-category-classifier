@@ -1,0 +1,80 @@
+# Critical-fixes verification run - 2026-12-02T14:37:29Z - branch fix/critical-presentation - base 70c336e
+
+### t9_critical_fixes.py
+[PASS] T9a invalid upload (corrupted.jpg): error shown, Performance and History tabs rendered, no exception - errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; tabs_rendered=True; exceptions=0
+[PASS] T9a invalid upload (text file renamed .png): error shown, Performance and History tabs rendered, no exception - errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; tabs_rendered=True; exceptions=0
+[PASS] T9b valid upload analysed; category named; cosine not a headline metric; caveats shown - metrics=[('Predicted Fakeddit category', '4 · False Connection'), ('Model confidence', '98.78%')]
+[PASS] T9b-2 tabs still rendered after a successful analysis; history uses category names
+[PASS] T9c validation column labelled NON-INDEPENDENT, 65.64 % shown, 'Not reported' gone, warning present
+[PASS] T9c-2 no 'ambiguity-aware' or 'Fake News Detection' claims; out-of-distribution caveat shown
+[PASS] T9d official test numbers still displayed (recomputed from confusion-matrix CSVs) - all present
+exit=0
+
+### t1_clean_text.py
+[PASS] T1a reproduction rate on Fakeddit validation + test titles - 112145/118661 = 94.5087% (threshold 94.5%)
+[PASS] T1b clean_text leaves an existing clean_title unchanged (apart from edge whitespace) - 118661/118661
+[PASS] T1c fixed cases - all matched
+[PASS] T1d deterministic
+exit=0
+
+### t2b_tokenizer_content.py <extracted reference tokenizer>
+[PASS] T2b-1 vocabulary identical - app 50265 vs reference 50265 entries
+[PASS] T2b-2 merge list identical (same order) - app 50000 vs reference 50000 merges
+[PASS] T2b-3 special/added tokens identical - [(0, '<s>'), (1, '<pad>'), (2, '</s>'), (3, '<unk>'), (50264, '<mask>')]
+[PASS] T2b-4 normalizer / pre-tokenizer / post-processor / decoder identical - all identical
+[PASS] T2b-5 identical input_ids / attention_mask on 4,000 texts - 4000/4000 identical
+exit=0
+
+### t3_t7_inference_checks.py
+[PASS] T7a checkpoint loads with strict=True - models/best_model.pt
+    cozywbv golden 4 0.999999 0.130596 | official-input 4 0.999999 0.134898 | app 4 0.999999 0.134898
+    ctk61yw golden 4 1.0 0.125335 | official-input 4 1.0 0.125741 | app 4 1.0 0.125741
+    c0gl7r golden 0 0.999863 0.002262 | official-input 0 0.999815 0.00516 | app 0 0.999815 0.00516
+    c0xdqy golden 0 0.990762 0.045342 | official-input 0 0.993638 0.027806 | app 0 0.993638 0.027806
+    7o9rmx golden 1 0.998887 0.085976 | official-input 1 0.99921 0.055127 | app 1 0.99921 0.055127
+[PASS] T3a official-input class matches notebook golden reference - 5/5; max |cosine diff| 0.0308
+[PASS] T3b app path class matches notebook golden reference - 5/5 (incl. 7o9rmx -> class 1)
+[PASS] T4 app path agrees with official input (clean_title) on local samples - new app path 103/103 = 100.00%; old raw-text path 94/98 = 95.92%; cleaned text identical to clean_title for 98/103
+[PASS] T5 identical outputs over 5 repeated runs (3 samples)
+[PASS] T6 transparency composited onto white; opaque images unchanged; PNG predicts - matches manual composite=True, differs from naive RGB=True, opaque unchanged=True, PNG class=0
+[PASS] T7b empty / letter-less text rejected with ValueError - [True, True, True]
+[PASS] T7c corrupted.jpg rejected by PIL (as in app.py)
+[PASS] T7d decision engine 6 functional + 4 invalid + 3 format/integration checks - 13/13
+exit=0
+
+### t6b_e2e_transparency.py
+[PASS] T6b RGBA PNG: transparency present when reaching prepare_image
+[PASS] T6b RGBA PNG: image reaching the model transform is RGB
+[PASS] T6b RGBA PNG: pixels reaching transform equal the white composite
+[PASS] T6b RGBA PNG: fully transparent pixels became white
+[PASS] T6b RGBA PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b RGBA PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b RGBA PNG: tokenizer received exactly one positional arg (model_text)
+[PASS] T6b LA PNG: transparency present when reaching prepare_image
+[PASS] T6b LA PNG: image reaching the model transform is RGB
+[PASS] T6b LA PNG: pixels reaching transform equal the white composite
+[PASS] T6b LA PNG: fully transparent pixels became white
+[PASS] T6b LA PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b LA PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b LA PNG: tokenizer received exactly one positional arg (model_text)
+[PASS] T6b Palette+tRNS PNG: transparency present when reaching prepare_image
+[PASS] T6b Palette+tRNS PNG: image reaching the model transform is RGB
+[PASS] T6b Palette+tRNS PNG: pixels reaching transform equal the white composite
+[PASS] T6b Palette+tRNS PNG: fully transparent pixels became white
+[PASS] T6b Palette+tRNS PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b Palette+tRNS PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b Palette+tRNS PNG: tokenizer received exactly one positional arg (model_text)
+exit=0
+
+### t7e_app_smoke.py
+[PASS] T7e-1 app runs without exceptions - 0 exception(s)
+[PASS] T7e-2 approved threshold wording present
+[PASS] T7e-3 unsupported wording removed
+[PASS] T7e-4 three tabs rendered - 3 tabs
+exit=0
+
+### t8_integrity.py
+[PASS] T8a no original file missing - 183/183 present
+[PASS] T8b only approved files changed (excluding documented __pycache__ artefacts) - approved edits changed: ['TapCheck/app.py', 'TapCheck/model.py']; regenerated __pycache__ artefacts: ['TapCheck/__pycache__/model.cpython-311.pyc']
+[PASS] T8c all checkpoints byte-identical - 3 checkpoint files verified
+exit=0

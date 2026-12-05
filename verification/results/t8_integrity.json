@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "test": "T8a no original file missing",
+      "status": "PASS",
+      "details": "183/183 present"
+    },
+    {
+      "test": "T8b only approved files changed (excluding documented __pycache__ artefacts)",
+      "status": "PASS",
+      "details": "approved edits changed: ['TapCheck/app.py', 'TapCheck/model.py']; regenerated __pycache__ artefacts: ['TapCheck/__pycache__/model.cpython-311.pyc']"
+    },
+    {
+      "test": "T8c all checkpoints byte-identical",
+      "status": "PASS",
+      "details": "3 checkpoint files verified"
+    },
+    {
+      "test": "T8d every relocated file present at its new path with its original SHA-256",
+      "status": "PASS",
+      "details": "21/21 relocated files verified"
+    }
+  ],
+  "changed": [
+    "TapCheck/__pycache__/model.cpython-311.pyc",
+    "TapCheck/app.py",
+    "TapCheck/model.py"
+  ],
+  "missing": [],
+  "documented_build_artefacts": [
+    "TapCheck/__pycache__/model.cpython-311.pyc"
+  ],
+  "relocations": {
+    "TapCheck/app_backup.py": "TapCheck/backups/app_backup.py",
+    "TapCheck/evaluate_100_samples.py": "TapCheck/legacy_scripts/evaluate_100_samples.py",
+    "TapCheck/inspect_checkpoint.py": "TapCheck/legacy_scripts/inspect_checkpoint.py",
+    "TapCheck/prepare_100_samples.py": "TapCheck/legacy_scripts/prepare_100_samples.py",
+    "TapCheck/prepare_dataset_samples.py": "TapCheck/legacy_scripts/prepare_dataset_samples.py",
+    "TapCheck/test_image_swapping.py": "TapCheck/legacy_scripts/test_image_swapping.py",
+    "TapCheck/test_modality_ablation.py": "TapCheck/legacy_scripts/test_modality_ablation.py",
+    "TapCheck/test_model.py": "TapCheck/legacy_scripts/test_model.py",
+    "TapCheck/test_multimodal_sensitivity.py": "TapCheck/legacy_scripts/test_multimodal_sensitivity.py",
+    "TapCheck/test_prediction.py": "TapCheck/legacy_scripts/test_prediction.py",
+    "TapCheck/test_prediction_consistency.py": "TapCheck/legacy_scripts/test_prediction_consistency.py",
+    "TapCheck/test_real_dataset_samples.py": "TapCheck/legacy_scripts/test_real_dataset_samples.py",
+    "TapCheck/100_sample_mismatch_results.csv": "TapCheck/results/100_sample_mismatch_results.csv",
+    "TapCheck/class_wise_fusion_recovery.csv": "TapCheck/results/class_wise_fusion_recovery.csv",
+    "TapCheck/cosine_fusion_confusion_matrix.csv": "TapCheck/results/cosine_fusion_confusion_matrix.csv",
+    "TapCheck/decision_engine_test_report.json": "TapCheck/results/decision_engine_test_report.json",
+    "TapCheck/fusion_corrects_both_baselines.csv": "TapCheck/results/fusion_corrects_both_baselines.csv",
+    "TapCheck/real_dataset_sample_results.csv": "TapCheck/results/real_dataset_sample_results.csv",
+    "TapCheck/resnet50_confusion_matrix.csv": "TapCheck/results/resnet50_confusion_matrix.csv",
+    "TapCheck/roberta_confusion_matrix.csv": "TapCheck/results/roberta_confusion_matrix.csv",
+    "TapCheck/tapcheck_analysis_history.csv": "TapCheck/results/tapcheck_analysis_history.csv"
+  }
+}

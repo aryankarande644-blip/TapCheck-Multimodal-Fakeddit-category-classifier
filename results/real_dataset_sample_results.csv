@@ -1,0 +1,6 @@
+id,actual,predicted,correct,confidence,cosine_similarity
+cozywbv,4,4,True,100.0,0.175
+ctk61yw,4,4,True,100.0,0.1257
+c0gl7r,0,0,True,99.99,0.0092
+c0xdqy,0,0,True,98.6,0.0278
+7o9rmx,5,5,True,99.58,0.0909

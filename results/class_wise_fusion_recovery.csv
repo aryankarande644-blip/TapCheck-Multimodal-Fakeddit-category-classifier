@@ -1,0 +1,7 @@
+class,recovered_samples,roberta_wrong_predictions,resnet_wrong_predictions,percentage_of_recoveries,total_class_samples,percentage_of_class_recovered
+0,74,74,74,5.71,21716,0.34
+1,143,143,143,11.04,3271,4.37
+2,962,962,962,74.29,10361,9.28
+3,101,101,101,7.8,1167,8.65
+4,6,6,6,0.46,17283,0.03
+5,9,9,9,0.69,2249,0.4

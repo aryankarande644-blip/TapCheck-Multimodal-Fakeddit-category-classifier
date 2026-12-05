@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "test": "T9a invalid upload (corrupted.jpg): error shown, Performance and History sections rendered, no exception",
+      "status": "PASS",
+      "details": "errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; sections_rendered=True; exceptions=0"
+    },
+    {
+      "test": "T9a invalid upload (text file renamed .png): error shown, Performance and History sections rendered, no exception",
+      "status": "PASS",
+      "details": "errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; sections_rendered=True; exceptions=0"
+    },
+    {
+      "test": "T9b valid upload analysed; category named; cosine not a headline metric; caveats shown",
+      "status": "PASS",
+      "details": "metrics=[('Predicted Fakeddit category', '4 · False Connection'), ('Model confidence', '98.78%')]"
+    },
+    {
+      "test": "T9b-2 sections still rendered after a successful analysis; history uses category names",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T9c validation column labelled NON-INDEPENDENT, 65.64 % shown, 'Not reported' gone, warning present",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T9c-2 no 'ambiguity-aware' or 'Fake News Detection' claims; out-of-distribution caveat shown",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T9d official test numbers still displayed (recomputed from confusion-matrix CSVs)",
+      "status": "PASS",
+      "details": "all present"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+id,title,true_label,original_image_id,shuffled_image_id,original_prediction,original_confidence,original_cosine,shuffled_prediction,shuffled_confidence,shuffled_cosine,original_correct,shuffled_correct,prediction_changed
+cgls65u,cutouts,4,cgls65u,bz1vpk,4,0.9999631643295288,0.18629106879234314,4,0.9999996423721313,0.1192515641450882,True,True,False
+73g03u,What happens when you take all the air out of Lay's? | They shrink.,5,73g03u,deuss8x,2,0.6403574347496033,0.06318560987710953,4,1.0,0.05052018165588379,False,False,True
+dp3fgar,snowy boarding,4,dp3fgar,bdlmf3,4,0.9999997615814209,0.05011943355202675,0,0.9739237427711487,0.07130255550146103,True,False,True
+5pfj4h,‘Big Bang Theory’ Season 11 Renewal Update: Johnny Galecki Does Not Want To Reprise His Role As Leonard?| Yes he does.,5,5pfj4h,7qp6h2,5,0.9999994039535522,0.04803749546408653,5,0.9997050166130066,0.07056684046983719,True,True,False
+bdlmf3,Notre-Dame Cathedral catches fire (2019),2,bdlmf3,b13eo0,2,0.993701696395874,0.04388625547289848,2,0.9993681311607361,0.05542915314435959,True,True,False
+cfmxhg,All Roads Lead To Hell - The Elemental Peas,1,cfmxhg,5ow5hq,2,0.4564112722873688,0.06150180101394653,1,0.9948898553848267,0.08455005288124084,False,True,True
+6r7cfj,Boy Scouts: Top leaders didn't call Trump to praise speech (directly contradicting Trump who said one did),0,6r7cfj,cgmo2p8,0,0.9976291060447693,0.012435562908649445,0,0.9720110297203064,0.0004878469917457551,True,True,False
+awooii,This pop was labeled upside down,0,awooii,dp3fgar,0,0.9998968839645386,0.007806374691426754,0,0.992081880569458,0.09131114184856415,True,True,False
+c8a8v1j,Does anyone know if there is another space suit sitting around that I can barrow?,4,c8a8v1j,cw3vyj,4,0.9994516968727112,0.20865492522716522,3,0.9999939203262329,0.21122199296951294,True,False,True
+36jvyn,PsBattle: Baby Elephant in new zoo habitat,0,36jvyn,9hemez,0,0.5646248459815979,0.004646294750273228,0,0.553328812122345,0.017318442463874817,True,True,False
+dc72li,WATCHTOWERS. - ASBESTOS SKIES,1,dc72li,dbfjoh,0,0.8397403359413147,0.0016640962567180395,5,0.5043018460273743,0.0006405910826288164,False,False,True
+4b94o7,My tile cutter is adorable,2,4b94o7,2nnuxr,2,0.9999480247497559,0.04169345647096634,2,0.9984908103942871,0.06747455149888992,True,True,False
+d57naiw,"Oh, right there.",4,d57naiw,4l8ul9,4,1.0,0.09095229208469391,2,0.9999901056289673,0.027409635484218597,True,False,True
+cgmo2p8,Bill! Bill! Bill!,4,cgmo2p8,cnhct15,2,0.9777362942695618,0.016289696097373962,4,0.9999997615814209,0.09883008897304535,False,True,True
+ek52rl0,available here,4,ek52rl0,cx1zloy,4,1.0,0.1872679442167282,4,1.0,0.18639340996742249,True,True,False
+6rbh36,"What’s behind the Dow’s stunning rise to 22,000",0,6rbh36,cuzs4qz,0,0.9821218252182007,0.02461494319140911,4,0.9999998807907104,0.09704586863517761,True,False,True
+4a497f,"Honest Co. faces big questions after lawsuits, exposé",0,4a497f,73g03u,0,0.998217761516571,0.01514999195933342,0,0.9818090796470642,0.06919712573289871,True,True,False
+8tbpsl,FOUND poster of early Trump campaign footage 1985,2,8tbpsl,cc4m8ke,5,1.0,0.0609898641705513,5,0.9999997615814209,0.10604798793792725,False,False,False
+cvdkqb,PsBattle: Dog Looking Out Window,0,cvdkqb,cw2b8g,0,0.9643723964691162,0.009376872330904007,0,0.8483413457870483,0.0,True,True,False
+18spua,My son enjoying the floating ball vent,0,18spua,8veq6v,0,0.6360285878181458,0.0,0,0.7488183379173279,0.00907254870980978,True,True,False
+bu15kc,Modern day mining claim found in a pill bottle tied to a post in the middle of the desert. Claims the surrounding 264 feet for mineral mining.,0,bu15kc,5pfj4h,0,0.984006941318512,0.03643348440527916,0,0.7088350057601929,0.0034279501996934414,True,True,False
+9jgfgh,"Reddit, do your thing and slap an album title on this",1,9jgfgh,c8nfob,1,0.9937314391136169,0.15484237670898438,1,0.9996711015701294,0.08061851561069489,True,True,False
+dbfjoh,manowar - fighting the-world,1,dbfjoh,6rbh36,5,0.680453360080719,0.026361927390098572,0,0.7356380820274353,0.03782959282398224,False,False,True
+b86y69,One of the safety labels on this lathe.,0,b86y69,3x4d9v,0,0.9953536987304688,0.069024957716465,0,0.9991620779037476,0.020822620019316673,True,True,False
+ctob0y,This plant that started growing in my grill cover after being left there for a few months.,0,ctob0y,c6yi4wr,0,0.9938681721687317,0.023639816790819168,0,0.9733235836029053,0.08319267630577087,True,True,False
+c8nfob,Found this Lizard chilling at the grocery store.,0,c8nfob,d45s2dt,2,0.8300186991691589,0.004783622920513153,4,0.9999998807907104,0.08010551333427429,False,False,True
+4l8ul9,What happened when an already-crazed city charged people to reserve space at a public park | People got angry and signed a petition,5,4l8ul9,5naqeg,2,0.56046062707901,0.10022330284118652,0,0.817203938961029,0.061760179698467255,False,False,True
+d8xchbj,Call me daddy,4,d8xchbj,4xedur,4,0.9999998807907104,0.1290345937013626,2,0.9479982256889343,0.09043106436729431,True,False,True
+b7jv62,Nano Particles at x100000 zoom,0,b7jv62,9juu0m,0,0.7488991022109985,0.00025942569482140243,2,0.9641428589820862,0.021184591576457024,True,False,True
+3wjilm,Koch Brothers Get Each Other Same Election For Christmas,1,3wjilm,cfmxhg,0,0.8419023156166077,0.022012867033481598,0,0.9735656976699829,0.00517723523080349,False,False,False
+4xedur,Quiz: Has It Been An Honor To Serve With Me?,1,4xedur,ctob0y,1,0.9999229907989502,0.055361319333314896,1,0.9996575117111206,0.08955815434455872,True,True,False
+9erwyh,School bus with a rear spoiler,0,9erwyh,b86y69,0,0.8884398937225342,0.05341074615716934,0,0.8571709394454956,0.06044510379433632,True,True,False
+cot85vx,I think they did it wrong,4,cot85vx,36jvyn,4,1.0,0.0698850229382515,0,0.6959174275398254,0.07247577607631683,True,False,True
+1sm9wh,"Flamboyant ""Stop Gay Sex"" protestor in India",0,1sm9wh,d57naiw,0,0.9999208450317383,0.005643307231366634,4,0.9999152421951294,0.10947780311107635,True,False,True
+3ag0if,An NRA director has blamed the Charleston church shooting deaths on the pastor,0,3ag0if,ciyvf2,0,0.9995381832122803,0.03317597135901451,0,0.9981582760810852,0.06004023551940918,True,True,False
+2mpmu8,Newly elected B.C. councillor will light himself on fire following higher voter turnout,0,2mpmu8,cuhkh9,0,0.9945387244224548,0.0,0,0.9988300204277039,0.02873150259256363,True,True,False
+7qp6h2,This onion is LIT,2,7qp6h2,8f8j5t,2,0.9584073424339294,0.0009529251256026328,0,0.5209320783615112,0.06765448302030563,True,False,True
+ciyvf2,My flight went directly over Mount St. Helens.,0,ciyvf2,99naht,0,0.944176435470581,0.045505110174417496,0,0.9426609873771667,0.05422858148813248,True,True,False
+bec5fm,This perfectly round jungle hill,2,bec5fm,6ge92v,0,0.9716029167175293,0.015297912992537022,0,0.8595335483551025,0.11536788940429688,False,False,False
+99naht,(South Africa) ANC won’t allow land grabs - will protect property rights‚ says Agri SA,0,99naht,cot85vx,0,0.9991055130958557,0.04115600138902664,4,0.9692501425743103,0.12367178499698639,True,False,True
+cib508,A salon on my street uses C list celebrities to sell their services,0,cib508,38yc7o,0,0.996275782585144,0.03666190430521965,0,0.9959024786949158,0.00913687888532877,True,True,False
+d8i7jih,Poker night,4,d8i7jih,c8b93mx,4,1.0,0.10232622921466827,4,0.8651247620582581,0.10313583165407181,True,True,False
+5ow5hq,"Richard Hammond revealed his net worth and it left fans speechless | $25m, and it didn't. (86 clicks saved)",5,5ow5hq,5uh1kp,5,0.9999946355819702,0.12511877715587616,5,0.9999897480010986,0.05298299342393875,True,True,False
+8723y8,PsBattle: This fat cat lying.,0,8723y8,dc72li,0,0.93932044506073,0.0019230814650654793,0,0.9665070176124573,0.03825351968407631,True,True,False
+9hemez,"""Silence please!"", Austrian environmental poster, H. Kacher, 1960's",5,9hemez,c9b6tge,5,1.0,0.18579402565956116,5,0.9999994039535522,0.20365557074546814,True,True,False
+cnhct15,"C'mon, it's just a kids toy",4,cnhct15,28hztt,4,0.9999996423721313,0.0919487401843071,4,0.569468080997467,0.04253664240241051,True,True,False
+79x0hv,"The United States, as traitors and tyrants would have it (US, 1864)",5,79x0hv,4irul9,5,1.0,0.19280940294265747,5,1.0,0.18220749497413635,True,True,False
+bz1vpk,My local pub has broken cymbals as lamp shades,0,bz1vpk,9jgfgh,0,0.9935621023178101,0.07736026495695114,0,0.9941270351409912,0.00016790549852885306,True,True,False
+cwv5ls,The clouds make the sun look like a rocket being launched.,0,cwv5ls,d8i7jih,0,0.9161416292190552,0.00653679296374321,4,0.9999716281890869,0.08889442682266235,True,False,True
+4cvd6t,"""Strengthen Yourself by Confronting High Waves and Mighty Winds!"", People's Republic of China, 1966",5,4cvd6t,7cat61,5,1.0,0.13468721508979797,5,1.0,0.14087612926959991,True,True,False
+cdg0o7,This souvenir shop in Budapest showcases magnets on real fridges,0,cdg0o7,cq1e5yu,0,0.9992318153381348,0.027416719123721123,4,0.9999881982803345,0.12553326785564423,True,False,True
+81zeux,Sex Stew - Gentle Lovin',1,81zeux,3ag0if,1,0.8756711483001709,0.08184868842363358,0,0.6877503395080566,0.08784168213605881,True,False,True
+3x4d9v,PsBattle: This dog's weird facial expression,0,3x4d9v,32pg0a,0,0.9988265633583069,0.028803013265132904,0,0.9855297207832336,0.029182394966483116,True,True,False
+4irul9,A jetski that caught on fire and was quickly extinguished.,2,4irul9,awooii,0,0.5718092918395996,0.028077825903892517,0,0.9955739974975586,0.0,False,False,False
+8e263i,Woman who has totally run out of career options to become a life coach,1,8e263i,ba8vze,1,1.0,0.09774775058031082,1,1.0,0.08627424389123917,True,True,False
+cs0zmu,Didn’t remember ordering “diet ranch”,0,cs0zmu,8723y8,2,0.5313822031021118,0.0035666381008923054,2,0.8369472026824951,0.02707420289516449,False,False,False
+c8b93mx,Arnold.,4,c8b93mx,cgls65u,4,0.5704644322395325,0.12846492230892181,2,0.5452051162719727,0.060597408562898636,True,False,True
+32pg0a,"NY State Researchers just declared that Onondaga Lake, once one of the most polluted lakes in the world, is now clean enough to swim in. Ending a ban that has lasted 75 years.",0,32pg0a,cs0zmu,0,0.9973191618919373,0.03218691423535347,0,0.9989450573921204,0.002849841956049204,True,True,False
+7k2y79,Calculated /s. This sentiment could be extended to the guy who's dad looks like a sick album cover,3,7k2y79,2mpmu8,1,0.9977251887321472,0.11083737015724182,1,0.9993883371353149,0.10725556313991547,False,False,False
+38yc7o,Security cameras making a cute face (from /r/MildlyInteresting),2,38yc7o,4a497f,2,0.9773716926574707,0.03898686543107033,2,0.8386997580528259,0.011886886321008205,True,True,False
+2nnuxr,Condom,2,2nnuxr,cb4lx8,2,0.9933682084083557,0.04541171342134476,1,0.9225685596466064,0.029724761843681335,True,False,True
+5uh1kp,"R. Alexander Acosta, Law School Dean, Is Trump's New Pick for Labor",0,5uh1kp,3wjilm,0,0.9918069243431091,0.0,0,0.9468043446540833,0.01035402249544859,True,True,False
+8veq6v,This Mine Threatens America’s Largest Wild Salmon Run,0,8veq6v,bec5fm,0,0.992355465888977,0.024477098137140274,0,0.9851142168045044,0.03577311336994171,True,True,False
+cd2xrjl,ciggies,4,cd2xrjl,cwv5ls,4,1.0,0.09890080988407135,2,0.980463445186615,0.06429719924926758,True,False,True
+9juu0m,This hand drying machine has a UV beam to kill the bacteria on your hands,0,9juu0m,4cvd6t,0,0.9936962723731995,0.04554551839828491,0,0.9400043487548828,0.0789032131433487,True,True,False
+642h3z,Mexican Immigrant waits at trump wall (2018) (Colourized),2,642h3z,c8a8v1j,2,1.0,0.12186603993177414,4,0.9584367871284485,0.12253477424383163,True,False,True
+cc4m8ke,Simpsons did it.,4,cc4m8ke,dkclevp,4,0.9996589422225952,0.057906489819288254,4,0.9973069429397583,0.03701064735651016,True,True,False
+b13eo0,"Donald Trump testing border wall prototypes for the Mexico border (2017, colorized)",2,b13eo0,bu15kc,2,0.999982476234436,0.08490337431430817,2,0.9986045956611633,0.05694719776511192,True,True,False
+c59zoso,Music can add color to your life,4,c59zoso,18spua,4,0.9999780654907227,0.052228279411792755,0,0.8242061734199524,0.0014125527814030647,True,False,True
+cx1zloy,We have lift-off!,4,cx1zloy,ek52rl0,4,0.9994882345199585,0.03406734764575958,4,0.9625602960586548,0.03653690591454506,True,True,False
+8f8j5t,Twin Bears rescued from frigid lake by local hero,2,8f8j5t,6r7cfj,0,0.9969366788864136,0.05748631805181503,0,0.9990887641906738,0.029741209000349045,False,False,False
+6g39np,PsBattle: View of pyramids from inside a Pizza Hut,0,6g39np,4b94o7,2,0.518532931804657,0.008538586087524891,2,0.9990731477737427,0.028609860688447952,False,False,False
+cvrdvyr,Literally zero effort.,4,cvrdvyr,cxuo7gk,4,0.9999855756759644,0.11557816714048386,4,0.9999992847442627,0.11459103226661682,True,True,False
+cw3vyj,"50 Million Indonesians are being silenced, by Hendrik Pieck (1929), Netherland",5,cw3vyj,642h3z,5,1.0,0.06464195996522903,5,1.0,0.1866750419139862,True,True,False
+7wjvhu,harmacy - abolish emotion,1,7wjvhu,cbxl6md,1,0.9999667406082153,0.1257438212633133,4,0.9951210618019104,0.1519273966550827,True,False,True
+cuzs4qz,Jennifer Lopez and Gwyneth Paltrow dressed as Trey Parker and Matt Stone dressed as Jennifer Lopez and Gwyneth Paltrow,4,cuzs4qz,b7jv62,4,1.0,0.027507338672876358,0,0.9921432733535767,0.02830766886472702,True,False,True
+ba8vze,The bar at my local ski area has the trail map burned into it,0,ba8vze,79x0hv,0,0.9944562315940857,0.011977835558354855,0,0.989924430847168,0.06595777720212936,True,True,False
+cw2b8g,This half penny from 1947,0,cw2b8g,81zeux,0,0.9943233728408813,0.0056318603456020355,0,0.9299280047416687,0.12412489205598831,True,True,False
+7cat61,"20 states, 50 cities sign pledge to abide by Paris agreement even if US withdraws",0,7cat61,c2k69x,0,0.9983885288238525,0.0,0,0.9951395988464355,0.004581146407872438,True,True,False
+dkclevp,In the studio,4,dkclevp,8e263i,4,0.9998148083686829,0.07580499351024628,1,0.5590097308158875,0.18417972326278687,True,False,True
+c2k69x,Kendrick Lamar- Good kid maad city,1,c2k69x,7wjvhu,1,0.9999387264251709,0.09643418341875076,1,0.9998181462287903,0.11527960002422333,True,True,False
+cb4lx8,Men Wanted for the Army - date unknown,5,cb4lx8,8zfgmv,5,1.0,0.1532459557056427,5,1.0,0.1970985233783722,True,True,False
+c0svfl,Leaning Tower if Burno Venice Italy,0,c0svfl,c59zoso,0,0.9884815216064453,0.023696336895227432,0,0.8571547865867615,0.15079259872436523,True,True,False
+c8zkcgr,If you insist good sir,4,c8zkcgr,6g39np,4,0.991834282875061,0.05926777049899101,2,0.769952118396759,0.0520535409450531,True,False,True
+deuss8x,Totoro,4,deuss8x,9erwyh,4,1.0,0.16447851061820984,2,0.675179660320282,0.09347610920667648,True,False,True
+cbxl6md,Other Discussions,4,cbxl6md,8tbpsl,4,1.0,0.13598310947418213,4,0.8242577314376831,0.12308330088853836,True,True,False
+8zfgmv,Dried out leather cushions,2,8zfgmv,1sm9wh,2,0.9980241060256958,0.07468730956315994,0,0.7618546485900879,0.007291001733392477,True,False,True
+28hztt,I have no idea because...,0,28hztt,cvdkqb,4,0.7139702439308167,0.07466062903404236,2,0.4897639751434326,0.11913679540157318,False,False,True
+c6yi4wr,Troll,4,c6yi4wr,7k2y79,4,1.0,0.13737130165100098,2,0.9389928579330444,0.03647010773420334,True,False,True
+cuhkh9,Urban Causeway - The Arrogance,1,cuhkh9,c0svfl,1,0.9994515776634216,0.07482798397541046,0,0.4331793785095215,0.024019397795200348,True,False,True
+d45s2dt,poor lady,4,d45s2dt,cdg0o7,4,1.0,0.0869559496641159,2,0.8151704668998718,0.030599091202020645,True,False,True
+cz9rtxo,Spiderman moment,4,cz9rtxo,cd2xrjl,4,1.0,0.06438243389129639,4,1.0,0.06436063349246979,True,True,False
+6ge92v,Mountain Gate - Paradise,1,6ge92v,c8zkcgr,1,0.9935867786407471,0.10362307727336884,1,0.6037785410881042,0.17150209844112396,True,True,False
+c9b6tge,Bubbie will save you.,4,c9b6tge,6pizqa,4,0.9996263980865479,0.1182740181684494,2,0.920153021812439,0.07611005008220673,True,False,True
+5naqeg,Aerial raid during Operation Colossus over Southern Italy (1941),2,5naqeg,cib508,2,0.9999971389770508,0.06686937063932419,2,0.9999605417251587,0.09193359315395355,True,True,False
+cxuo7gk,"Becky, I don't even remember what happened last night.",4,cxuo7gk,cz9rtxo,4,0.9999994039535522,0.0924590453505516,4,1.0,0.0997382327914238,True,True,False
+cq1e5yu,done.,4,cq1e5yu,cvrdvyr,4,1.0,0.13660377264022827,4,0.9999998807907104,0.14561936259269714,True,True,False
+6pizqa,Mustached building,2,6pizqa,d8xchbj,2,0.9975337982177734,0.03970736637711525,4,0.9965524673461914,0.13025885820388794,True,False,True

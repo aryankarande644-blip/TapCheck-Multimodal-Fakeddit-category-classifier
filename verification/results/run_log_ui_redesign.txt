@@ -1,0 +1,91 @@
+# UI redesign verification run (final, after Class 0 recall display correction) - 2026-12-02T16:01:10Z - branch ui/redesign - base 73b738f
+
+### t1_clean_text.py
+[PASS] T1a reproduction rate on Fakeddit validation + test titles - 112145/118661 = 94.5087% (threshold 94.5%)
+[PASS] T1b clean_text leaves an existing clean_title unchanged (apart from edge whitespace) - 118661/118661
+[PASS] T1c fixed cases - all matched
+[PASS] T1d deterministic
+exit=0
+
+### t2b_tokenizer_content.py <extracted reference tokenizer>
+[PASS] T2b-1 vocabulary identical - app 50265 vs reference 50265 entries
+[PASS] T2b-2 merge list identical (same order) - app 50000 vs reference 50000 merges
+[PASS] T2b-3 special/added tokens identical - [(0, '<s>'), (1, '<pad>'), (2, '</s>'), (3, '<unk>'), (50264, '<mask>')]
+[PASS] T2b-4 normalizer / pre-tokenizer / post-processor / decoder identical - all identical
+[PASS] T2b-5 identical input_ids / attention_mask on 4,000 texts - 4000/4000 identical
+exit=0
+
+### t3_t7_inference_checks.py
+[PASS] T7a checkpoint loads with strict=True - models/best_model.pt
+[PASS] T3a official-input class matches notebook golden reference - 5/5; max |cosine diff| 0.0308
+[PASS] T3b app path class matches notebook golden reference - 5/5 (incl. 7o9rmx -> class 1)
+[PASS] T4 app path agrees with official input (clean_title) on local samples - new app path 103/103 = 100.00%; old raw-text path 94/98 = 95.92%; cleaned text identical to clean_title for 98/103
+[PASS] T5 identical outputs over 5 repeated runs (3 samples)
+[PASS] T6 transparency composited onto white; opaque images unchanged; PNG predicts - matches manual composite=True, differs from naive RGB=True, opaque unchanged=True, PNG class=0
+[PASS] T7b empty / letter-less text rejected with ValueError - [True, True, True]
+[PASS] T7c corrupted.jpg rejected by PIL (as in app.py)
+[PASS] T7d decision engine 6 functional + 4 invalid + 3 format/integration checks - 13/13
+exit=0
+
+### t6b_e2e_transparency.py
+[PASS] T6b RGBA PNG: transparency present when reaching prepare_image
+[PASS] T6b RGBA PNG: image reaching the model transform is RGB
+[PASS] T6b RGBA PNG: pixels reaching transform equal the white composite
+[PASS] T6b RGBA PNG: fully transparent pixels became white
+[PASS] T6b RGBA PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b RGBA PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b RGBA PNG: tokenizer received exactly one positional arg (model_text)
+[PASS] T6b LA PNG: transparency present when reaching prepare_image
+[PASS] T6b LA PNG: image reaching the model transform is RGB
+[PASS] T6b LA PNG: pixels reaching transform equal the white composite
+[PASS] T6b LA PNG: fully transparent pixels became white
+[PASS] T6b LA PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b LA PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b LA PNG: tokenizer received exactly one positional arg (model_text)
+[PASS] T6b Palette+tRNS PNG: transparency present when reaching prepare_image
+[PASS] T6b Palette+tRNS PNG: image reaching the model transform is RGB
+[PASS] T6b Palette+tRNS PNG: pixels reaching transform equal the white composite
+[PASS] T6b Palette+tRNS PNG: fully transparent pixels became white
+[PASS] T6b Palette+tRNS PNG: tensor fed to model equals transform(white composite)
+[PASS] T6b Palette+tRNS PNG: tensor differs from naive convert('RGB') path
+[PASS] T6b Palette+tRNS PNG: tokenizer received exactly one positional arg (model_text)
+exit=0
+
+### t7e_app_smoke.py
+[PASS] T7e-1 app runs without exceptions (all sections) - 0 exception(s)
+[PASS] T7e-2 approved threshold wording present
+[PASS] T7e-3 unsupported wording removed
+[PASS] T7e-4 all five sections reachable from the sidebar and rendered - rendered: ['Home', 'Analyse', 'Results', 'Performance', 'History']
+exit=0
+
+### t8_integrity.py
+[PASS] T8a no original file missing - 183/183 present
+[PASS] T8b only approved files changed (excluding documented __pycache__ artefacts) - approved edits changed: ['TapCheck/app.py', 'TapCheck/model.py']; regenerated __pycache__ artefacts: ['TapCheck/__pycache__/model.cpython-311.pyc']
+[PASS] T8c all checkpoints byte-identical - 3 checkpoint files verified
+exit=0
+
+### t9_critical_fixes.py
+[PASS] T9a invalid upload (corrupted.jpg): error shown, Performance and History sections rendered, no exception - errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; sections_rendered=True; exceptions=0
+[PASS] T9a invalid upload (text file renamed .png): error shown, Performance and History sections rendered, no exception - errors=['Invalid or corrupted image. Please upload a valid JPG, JPEG, or PNG file.']; sections_rendered=True; exceptions=0
+[PASS] T9b valid upload analysed; category named; cosine not a headline metric; caveats shown - metrics=[('Predicted Fakeddit category', '4 · False Connection'), ('Model confidence', '98.78%')]
+[PASS] T9b-2 sections still rendered after a successful analysis; history uses category names
+[PASS] T9c validation column labelled NON-INDEPENDENT, 65.64 % shown, 'Not reported' gone, warning present
+[PASS] T9c-2 no 'ambiguity-aware' or 'Fake News Detection' claims; out-of-distribution caveat shown
+[PASS] T9d official test numbers still displayed (recomputed from confusion-matrix CSVs) - all present
+exit=0
+
+### t10_ui_redesign.py
+[PASS] T10a all five sections render without exceptions - rendered=['Home', 'Analyse', 'Results', 'Performance', 'History']; exceptions=0
+[PASS] T10a-2 no emoji used as icons or text in any section - hits=[]
+[PASS] T10b Performance tables identical to the previous UI, cell by cell, except the one approved Class 0 recall correction - 5 old vs 5 new dataframes; differences=[('0 · True', 'Recall', np.float64(87.01), np.float64(87.0))]
+[PASS] T10h class-wise table equals values recomputed from cosine_fusion_confusion_matrix.csv - 24 values checked; mismatches=[]
+[PASS] T10b-2 Performance metric cards identical (label, value, delta) - 7 metrics
+[PASS] T10b-3 every previous notice/caption still shown somewhere in the new UI - missing=[]
+[PASS] T10b-4 conclusions and interpretation text unchanged - 2 blocks
+[PASS] T10c app prediction equals a direct TapCheckPredictor call - class=4 conf=0.987792
+[PASS] T10d navigation: Home CTA, empty Results state, auto-open Results, Analyse another, history kept - [True, True, True, True, True]
+[PASS] T10e long text clamped with 'Show full text'; full text kept for inference and history - len=2929; expanders=['Show full text', 'Technical detail: cosine feature']
+[PASS] T10f user text is HTML-escaped in custom HTML blocks
+[PASS] T10g history CSV schema unchanged - ['Text', 'Predicted Category', 'Confidence', 'Decision']
+[PASS] T10g-2 all six category labels and all caveats present - missing=[]
+exit=0

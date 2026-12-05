@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "test": "T7a checkpoint loads with strict=True",
+      "status": "PASS",
+      "details": "models/best_model.pt"
+    },
+    {
+      "test": "T3a official-input class matches notebook golden reference",
+      "status": "PASS",
+      "details": "5/5; max |cosine diff| 0.0308"
+    },
+    {
+      "test": "T3b app path class matches notebook golden reference",
+      "status": "PASS",
+      "details": "5/5 (incl. 7o9rmx -> class 1)"
+    },
+    {
+      "test": "T4 app path agrees with official input (clean_title) on local samples",
+      "status": "PASS",
+      "details": "new app path 103/103 = 100.00%; old raw-text path 94/98 = 95.92%; cleaned text identical to clean_title for 98/103"
+    },
+    {
+      "test": "T5 identical outputs over 5 repeated runs (3 samples)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6 transparency composited onto white; opaque images unchanged; PNG predicts",
+      "status": "PASS",
+      "details": "matches manual composite=True, differs from naive RGB=True, opaque unchanged=True, PNG class=0"
+    },
+    {
+      "test": "T7b empty / letter-less text rejected with ValueError",
+      "status": "PASS",
+      "details": "[True, True, True]"
+    },
+    {
+      "test": "T7c corrupted.jpg rejected by PIL (as in app.py)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T7d decision engine 6 functional + 4 invalid + 3 format/integration checks",
+      "status": "PASS",
+      "details": "13/13"
+    }
+  ],
+  "t3_golden_parity": [
+    {
+      "id": "cozywbv",
+      "true_label": 4,
+      "golden_class": 4,
+      "golden_conf": 0.999999,
+      "golden_cos": 0.130596,
+      "official_input_class": 4,
+      "official_input_conf": 0.999999,
+      "official_input_cos": 0.134898,
+      "app_class": 4,
+      "app_conf": 0.999999,
+      "app_cos": 0.134898,
+      "app_model_text": "stargazer"
+    },
+    {
+      "id": "ctk61yw",
+      "true_label": 4,
+      "golden_class": 4,
+      "golden_conf": 1.0,
+      "golden_cos": 0.125335,
+      "official_input_class": 4,
+      "official_input_conf": 1.0,
+      "official_input_cos": 0.125741,
+      "app_class": 4,
+      "app_conf": 1.0,
+      "app_cos": 0.125741,
+      "app_model_text": "yeah"
+    },
+    {
+      "id": "c0gl7r",
+      "true_label": 0,
+      "golden_class": 0,
+      "golden_conf": 0.999863,
+      "golden_cos": 0.002262,
+      "official_input_class": 0,
+      "official_input_conf": 0.999815,
+      "official_input_cos": 0.00516,
+      "app_class": 0,
+      "app_conf": 0.999815,
+      "app_cos": 0.00516,
+      "app_model_text": "pd phoenix car thief gets instructions from youtube video"
+    },
+    {
+      "id": "c0xdqy",
+      "true_label": 0,
+      "golden_class": 0,
+      "golden_conf": 0.990762,
+      "golden_cos": 0.045342,
+      "official_input_class": 0,
+      "official_input_conf": 0.993638,
+      "official_input_cos": 0.027806,
+      "app_class": 0,
+      "app_conf": 0.993638,
+      "app_cos": 0.027806,
+      "app_model_text": "as trump accuses iran he has one problem his own credibility"
+    },
+    {
+      "id": "7o9rmx",
+      "true_label": 5,
+      "golden_class": 1,
+      "golden_conf": 0.998887,
+      "golden_cos": 0.085976,
+      "official_input_class": 1,
+      "official_input_conf": 0.99921,
+      "official_input_cos": 0.055127,
+      "app_class": 1,
+      "app_conf": 0.99921,
+      "app_cos": 0.055127,
+      "app_model_text": "believers hezbollah"
+    }
+  ],
+  "t4_disagreements": []
+}

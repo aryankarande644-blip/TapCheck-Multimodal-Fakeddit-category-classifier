@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "test": "T7e-1 app runs without exceptions (all sections)",
+      "status": "PASS",
+      "details": "0 exception(s)"
+    },
+    {
+      "test": "T7e-2 approved threshold wording present",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T7e-3 unsupported wording removed",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T7e-4 all five sections reachable from the sidebar and rendered",
+      "status": "PASS",
+      "details": "rendered: ['Home', 'Analyse', 'Results', 'Performance', 'History']"
+    }
+  ]
+}

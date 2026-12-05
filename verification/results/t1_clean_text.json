@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "test": "T1a reproduction rate on Fakeddit validation + test titles",
+      "status": "PASS",
+      "details": "112145/118661 = 94.5087% (threshold 94.5%)"
+    },
+    {
+      "test": "T1b clean_text leaves an existing clean_title unchanged (apart from edge whitespace)",
+      "status": "PASS",
+      "details": "118661/118661"
+    },
+    {
+      "test": "T1c fixed cases",
+      "status": "PASS",
+      "details": "all matched"
+    },
+    {
+      "test": "T1d deterministic",
+      "status": "PASS",
+      "details": ""
+    }
+  ],
+  "rows_checked": 118661
+}

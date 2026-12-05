@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "test": "T10a all five sections render without exceptions",
+      "status": "PASS",
+      "details": "rendered=['Home', 'Analyse', 'Results', 'Performance', 'History']; exceptions=0"
+    },
+    {
+      "test": "T10a-2 no emoji used as icons or text in any section",
+      "status": "PASS",
+      "details": "hits=[]"
+    },
+    {
+      "test": "T10b Performance tables identical to the previous UI, cell by cell, except the one approved Class 0 recall correction",
+      "status": "PASS",
+      "details": "5 old vs 5 new dataframes; differences=[('0 · True', 'Recall', np.float64(87.01), np.float64(87.0))]"
+    },
+    {
+      "test": "T10h class-wise table equals values recomputed from cosine_fusion_confusion_matrix.csv",
+      "status": "PASS",
+      "details": "24 values checked; mismatches=[]"
+    },
+    {
+      "test": "T10b-2 Performance metric cards identical (label, value, delta)",
+      "status": "PASS",
+      "details": "7 metrics"
+    },
+    {
+      "test": "T10b-3 every previous notice/caption still shown somewhere in the new UI",
+      "status": "PASS",
+      "details": "missing=[]"
+    },
+    {
+      "test": "T10b-4 conclusions and interpretation text unchanged",
+      "status": "PASS",
+      "details": "2 blocks"
+    },
+    {
+      "test": "T10c app prediction equals a direct TapCheckPredictor call",
+      "status": "PASS",
+      "details": "class=4 conf=0.987792"
+    },
+    {
+      "test": "T10d navigation: Home CTA, empty Results state, auto-open Results, Analyse another, history kept",
+      "status": "PASS",
+      "details": "[True, True, True, True, True]"
+    },
+    {
+      "test": "T10e long text clamped with 'Show full text'; full text kept for inference and history",
+      "status": "PASS",
+      "details": "len=2929; expanders=['Show full text', 'Technical detail: cosine feature']"
+    },
+    {
+      "test": "T10f user text is HTML-escaped in custom HTML blocks",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T10g history CSV schema unchanged",
+      "status": "PASS",
+      "details": "['Text', 'Predicted Category', 'Confidence', 'Decision']"
+    },
+    {
+      "test": "T10g-2 all six category labels and all caveats present",
+      "status": "PASS",
+      "details": "missing=[]"
+    }
+  ]
+}

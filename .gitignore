@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
+/tmp/
+
+# Large files (exceed GitHub 100MB limit)
+models/best_model.pt
+dataset/multimodal_only_samples/multimodal_train.tsv

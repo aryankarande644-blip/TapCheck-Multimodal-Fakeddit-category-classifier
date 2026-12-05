@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "test": "T6b RGBA PNG: transparency present when reaching prepare_image",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: image reaching the model transform is RGB",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: pixels reaching transform equal the white composite",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: fully transparent pixels became white",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: tensor fed to model equals transform(white composite)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: tensor differs from naive convert('RGB') path",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b RGBA PNG: tokenizer received exactly one positional arg (model_text)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: transparency present when reaching prepare_image",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: image reaching the model transform is RGB",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: pixels reaching transform equal the white composite",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: fully transparent pixels became white",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: tensor fed to model equals transform(white composite)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: tensor differs from naive convert('RGB') path",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b LA PNG: tokenizer received exactly one positional arg (model_text)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: transparency present when reaching prepare_image",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: image reaching the model transform is RGB",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: pixels reaching transform equal the white composite",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: fully transparent pixels became white",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: tensor fed to model equals transform(white composite)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: tensor differs from naive convert('RGB') path",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "T6b Palette+tRNS PNG: tokenizer received exactly one positional arg (model_text)",
+      "status": "PASS",
+      "details": ""
+    }
+  ],
+  "cases": {
+    "RGBA PNG": {
+      "upload_mode": "RGBA",
+      "transparent_pixels": 4800,
+      "model_text": "hello psbattle world",
+      "checks": {
+        "transparency present when reaching prepare_image": true,
+        "image reaching the model transform is RGB": true,
+        "pixels reaching transform equal the white composite": true,
+        "fully transparent pixels became white": true,
+        "tensor fed to model equals transform(white composite)": true,
+        "tensor differs from naive convert('RGB') path": true,
+        "tokenizer received exactly one positional arg (model_text)": true
+      }
+    },
+    "LA PNG": {
+      "upload_mode": "LA",
+      "transparent_pixels": 4800,
+      "model_text": "hello psbattle world",
+      "checks": {
+        "transparency present when reaching prepare_image": true,
+        "image reaching the model transform is RGB": true,
+        "pixels reaching transform equal the white composite": true,
+        "fully transparent pixels became white": true,
+        "tensor fed to model equals transform(white composite)": true,
+        "tensor differs from naive convert('RGB') path": true,
+        "tokenizer received exactly one positional arg (model_text)": true
+      }
+    },
+    "Palette+tRNS PNG": {
+      "upload_mode": "P",
+      "transparent_pixels": 7200,
+      "model_text": "hello psbattle world",
+      "checks": {
+        "transparency present when reaching prepare_image": true,
+        "image reaching the model transform is RGB": true,
+        "pixels reaching transform equal the white composite": true,
+        "fully transparent pixels became white": true,
+        "tensor fed to model equals transform(white composite)": true,
+        "tensor differs from naive convert('RGB') path": true,
+        "tokenizer received exactly one positional arg (model_text)": true
+      }
+    }
+  }
+}

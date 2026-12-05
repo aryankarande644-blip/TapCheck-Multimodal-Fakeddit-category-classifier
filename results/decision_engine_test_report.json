@@ -1,0 +1,32 @@
+{
+    "component": "TapCheck Ambiguity-Aware Decision Engine",
+    "threshold": 0.9,
+    "functional_tests": "6/6 passed",
+    "invalid_input_tests": "4/4 passed",
+    "frontend_format_tests": "2/2 passed",
+    "overall_status": "PASSED",
+    "tested_at_utc": "2026-11-28T18:29:14.740924+00:00",
+    "examples": {
+        "high_confidence": {
+            "predicted_category": "Class 2",
+            "confidence_percent": 95.0,
+            "status": "PREDICTION_AVAILABLE",
+            "review_required": false,
+            "message": "Prediction available. Further verification is recommended.",
+            "is_fact_checked": false
+        },
+        "low_confidence": {
+            "predicted_category": "Class 3",
+            "confidence_percent": 65.0,
+            "status": "NEEDS_REVIEW",
+            "review_required": true,
+            "message": "Prediction is uncertain. Human verification is recommended.",
+            "is_fact_checked": false
+        }
+    },
+    "limitations": [
+        "Confidence is a model softmax score, not a calibrated probability of correctness.",
+        "ACCEPT does not mean fact-checked or verified.",
+        "The engine applies a confidence threshold, not independent factual verification."
+    ]
+}
